@@ -1,0 +1,8 @@
+Spaghetti Carbonara | pasta:1, spek:1, ei:2, kaas:1 | Kook de pasta beetgaar, bak het spek krokant en roer van het vuur af geklutste eieren met kaas door de warme pasta.
+Uitsmijter | brood:2, ei:2, ham:1, boter:1 | Bak de eieren in boter naar wens, leg op sneetjes brood met ham en breng op smaak met peper en zout.
+Roerbakschotel Groenten | broccoli:1, paprika:1, wortel:2, olie:1 | Snijd de groenten in stukjes en roerbak ze kort in hete olie zodat ze knapperig blijven.
+Chili Con Carne | gehakt:1, kidneybonen:1, tomaat:3, ui:1, paprika:1 | Fruit de ui en paprika, rul het gehakt en stoof alles samen met tomaten en kidneybonen.
+Wrap Kip  | wrap:2, kipfilet:1, sla:1, tomaat:1 | Bak de kipreepjes gaar, verwarm de wraps kort en vul ze met kip, sla en tomaat.
+Aardappelpuree Met Worst | aardappel:4, melk:1, boter:1, worst:1 | Kook de aardappels gaar, stamp ze met warme melk en boter tot puree en bak de worst erbij.
+Salade Tonijn | tonijn:1, sla:1, komkommer:1, tomaat:2, olie:1 | Meng de sla, komkommer en tomaat met uitgelekte tonijn en een scheutje olie.
+Eiersalade | ei:3, mayonaise:1, bieslook:1 | Kook de eieren hard, prak ze fijn en meng met mayonaise en fijngesneden bieslook.
