@@ -1,0 +1,43 @@
+Hoe gaat het met de voortgang van je project? Loop je op schema? 
+
+Het voortgang van mijn project gaat goed, ik loop ook op schema 
+
+ 
+
+Heb je regelmatig gecommit? Zo nee, waarom niet? Zo ja, hoe heb je dat voor elkaar gekregen? 
+
+Nee gitlab werkte niet voor een tijdje, Ik had dus github gebruikt voor het project. 
+
+ 
+
+ 
+
+Kan je iets vertellen over de functionaliteit? Zit alles er in? Hoe ver ben je hiermee op het moment? Als het nog niet is gelukt, waarom is het nog niet gelukt? 
+
+Nog niet alle functionaliteit zit erin. Wat al werkt is het beheren van de voorraad tonen, toevoegen en verwijderen van ingrediënten het inladen van recepten uit recepten.txt, het controleren welke ingrediënten ontbreken, het bekijken van de bereidingswijze en het overzetten van ontbrekende producten naar de boodschappenlijst.  het koken van ingrediënten bij een recept moet nog worden gedaan. 
+
+ 
+
+Is het project nog redelijk hetzelfde als een paar weken terug of heb je wijzigingen doorgevoerd? Benoem er eens een paar? 
+
+Het project komt nog overeen met mijn plan: het is een terminalapplicatie met cijferkeuzes en OOP-klassen om voedselverspilling tegen te gaan. Maar ik ga dit verder uitwerken naar een gui. Ook heb ik:  
+
+In plaats van meteen een json-bestand voor voorraad en recepten te gebruiken, laad ik de recepten nu in vanuit recepten.txt met het formaat. 
+
+ Een aparte hulpfunctie get_number geschreven om numerieke invoer veilig te valideren.  
+
+ 
+
+Loop je nog tegen dingen aan? Zo ja, welke dingen zijn dat dan? 
+
+Om de opdracht een gui te maken met tkinter maar dat ga ik leren. 
+
+Heb je nieuwe inzichten opgedaan? Welke zijn dit? 
+
+Aparte mappen maken houd code overzichtelijker. 
+
+Wat wil je nog implementeren in je applicatie en hoe ga je de laatste paar weken gebruiken om ervoor te zorgen dat alles af komt? 
+
+In de laatste weken wil ik de applicatie verder uitbreiden met: 
+
+Een gui waarmee je op een overzichtelijke manier je voorraad kunt bekijken/aanpassen, recepten kunt checken en je boodschappenlijst kunt beheren. 
